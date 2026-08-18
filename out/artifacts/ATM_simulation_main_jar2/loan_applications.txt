@@ -1,0 +1,1 @@
+Loan Applied: 100000 | Rate: 21% | Tenure: 36 months | EMI: 3767.51

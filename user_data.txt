@@ -1,0 +1,144 @@
+Account Number: 6156994953395863
+Name: Debendra Kumar Mohanty
+Father's Name: Sridhar Mohanty
+Date of Birth: 1996-04-18
+Email: debendramohanty50@gmail.com
+City: bangalore
+State: karnattaka
+Pin Code: 560038
+Address: indiranagar
+Gender: Male
+Marital Status: Single
+Card Number: 831069443396
+PIN: 199683
+Start Amount: 1.0E33
+Email Service: No
+
+Account Number: 5573554136291017
+Name: Rabi
+Father's Name: Hari
+Date of Birth: 1999-05-06
+Email: debendramohanty50@gmail.com
+City: bangalore
+State: karnataka
+Pin Code: 560038
+Address: indiranagar
+Gender: Male
+Marital Status: Married
+Card Number: 991616116499
+PIN: 199999
+Start Amount: 1.0217E7
+Email Service: No
+
+Account Number: 0867613601002702
+Name: sridhar
+Father's Name: baidhar
+Date of Birth: 1978-05-01
+Email: devaadyasha@gmail.com
+City: blr
+State: ka
+Pin Code: 560038
+Address: blr
+Gender: Male
+Marital Status: Married
+Card Number: 951325650378
+PIN: 197895
+Start Amount: 100000
+Email Service: No
+
+Account Number: 2762610255719284
+Name: adyasha
+Father's Name: anil
+Date of Birth: 2001-01-01
+Email: devaadyasha@gmail.com
+City: bhdark
+State: odisha
+Pin Code: 756166
+Address: bhadrak
+Gender: Male
+Marital Status: Single
+Card Number: 200112134567
+PIN: 200112
+Start Amount: 84000.0
+Email Service: Yes
+
+Account Number: 1089453773717652
+Name: manas
+Father's Name: uma
+Date of Birth: 1995-01-01
+Email: debendramohanty50@gmail.com
+City: balasore
+State: odisha
+Pin Code: 756166
+Address: balasore
+Gender: Male
+Marital Status: Single
+Card Number: 199512345678
+PIN: 199512
+Start Amount: 5000
+Email Service: Yes
+
+Account Number: 2208278164951133
+Name: Hemanth
+Father's Name: ABC
+Date of Birth: 2000-01-01
+Email: hemanthaddeypalli@gmail.com
+City: nellor
+State: AP
+Pin Code: 602236
+Address: AP
+Gender: Male
+Marital Status: Married
+Card Number: 628147161812
+PIN: 628147
+Start Amount: 5000
+Email Service: Yes
+
+Account Number: 8905286024448005
+Name: pramod
+Father's Name: pravakar
+Date of Birth: 1997-01-01
+Email: pn694555@gmail.com
+City: bls
+State: odisha
+Pin Code: 560038
+Address: bls
+Gender: Male
+Marital Status: Married
+Card Number: 917852881112
+PIN: 123456
+Start Amount: 3500.0
+Email Service: No
+
+Account Number: 1022874774493074
+Name: akash
+Father's Name: Ashok
+Date of Birth: 2001-01-06
+Email: debendramohanty50@gmail.com
+City: blr
+State: ka
+Pin Code: 560038
+Address: blr
+Gender: Male
+Marital Status: Single
+Card Number: 778899445566
+PIN: 112233
+Start Amount: 3000
+Email Service: Yes
+
+Account Number: 1903172162921295
+Name: hemanth
+Father's Name: ashok
+Date of Birth: 2002-01-01
+Email: hemanthaddeypalli@gmail.com
+City: banglore
+State: karnataka
+Pin Code: 524004
+Address: marthahalli
+Gender: Male
+Marital Status: Single
+Card Number: 628147161811
+PIN: 123456
+Start Amount: 48900.0
+Email Service: Yes
+

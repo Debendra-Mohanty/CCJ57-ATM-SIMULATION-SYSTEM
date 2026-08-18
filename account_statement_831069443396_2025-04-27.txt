@@ -1,0 +1,12 @@
+Account Number: 6156994953395863
+Deposit Time: 2025-04-27T16:57:14.212202500
+Deposit Amount: 10000.0 ₹
+
+Account Number: 6156994953395863
+Withdrawal Time: 2025-04-27T16:57:34.024422100
+Withdrawal Amount: 100.0 ₹
+
+Account Number: 6156994953395863
+Deposit Time: 2025-04-27T18:36:51.577922800
+Deposit Amount: 200000.0 ₹
+

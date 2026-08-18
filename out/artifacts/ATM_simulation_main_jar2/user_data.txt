@@ -1,0 +1,32 @@
+Account Number: 7153640165967346
+Name: hari
+Father's Name: ram
+Date of Birth: 2001-01-01
+Email: debendramohanty50@gmail.com
+City: blr
+State: kar
+Pin Code: 756166
+Address: blr
+Gender: Male
+Marital Status: Married
+Card Number: 112233445566
+PIN: 112233
+Start Amount: 7500.0
+Email Service: Yes
+
+Account Number: 5950219223796053
+Name: hema
+Father's Name: aaddipali
+Date of Birth: 2000-01-01
+Email: hemanthaddeypalli@gmail.com
+City: nellor
+State: Telengana
+Pin Code: 123456
+Address: nellore
+Gender: Male
+Marital Status: Single
+Card Number: 445566112233
+PIN: 112233
+Start Amount: 15000.0
+Email Service: Yes
+

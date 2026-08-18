@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="exLib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/atm/src/exLib/activation-1.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/atm/src/exLib/javax.mail-1.6.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

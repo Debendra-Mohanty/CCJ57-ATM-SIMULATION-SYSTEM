@@ -1,0 +1,6 @@
+Loan Applied: 1000 | Rate: 12% | Tenure: 15 months | EMI: 72.12
+Loan Applied: 10000 | Rate: 10% | Tenure: 12 months | EMI: 879.16
+Loan Applied: 100000 | Rate: 10% | Tenure: 36 months | EMI: 3226.72
+Loan Applied: 100000 | Rate: 10% | Tenure: 36 months | EMI: 3226.72
+Loan Applied: 100000 | Rate: 10% | Tenure: 10 months | EMI: 10464.04
+Loan Applied: 100000 | Rate: 22% | Tenure: 24 months | EMI: 5187.82

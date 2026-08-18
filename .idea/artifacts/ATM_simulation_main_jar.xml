@@ -1,0 +1,12 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ATM-simulation-main:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/ATM_simulation_main_jar</output-path>
+    <root id="archive" name="ATM-simulation-main.jar">
+      <element id="module-output" name="ATM-simulation-main" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/atm/src/exLib/javax.mail-1.6.2.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/atm/out/production/atm/exLib/javax.mail-1.6.2.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/atm/out/production/atm/exLib/activation-1.1.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/atm/src/exLib/activation-1.1.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
